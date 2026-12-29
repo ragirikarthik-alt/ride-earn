@@ -1,0 +1,8 @@
+<resources>
+    <color name="widget_card">#141414</color>
+    <style name="Theme.RideEarn" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0A0A0A</item>
+        <item name="android:windowSplashScreenBackground">#0A0A0A</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

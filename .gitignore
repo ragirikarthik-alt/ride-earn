@@ -1,0 +1,21 @@
+# Signing key and password: never commit
+/signing/
+*.jks
+*.keystore
+keystore.properties
+
+# Build output
+*.apk
+*.aab
+*.idsig
+build/
+.gradle/
+.kotlin/
+local.properties
+
+# Editor and system
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

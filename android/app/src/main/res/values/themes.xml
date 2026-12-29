@@ -1,0 +1,10 @@
+<resources>
+    <color name="widget_card">#FFFFFF</color>
+    <color name="icon_bg_yellow">#FFE600</color>
+    <color name="icon_bg">#000000</color>
+    <style name="Theme.RideEarn" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#EFEFEF</item>
+        <item name="android:windowSplashScreenBackground">#EFEFEF</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

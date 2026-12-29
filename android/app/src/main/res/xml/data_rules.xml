@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nothing goes to the cloud; a cable or Smart Switch transfer to a new phone still carries the data. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" /><exclude domain="file" /><exclude domain="database" /><exclude domain="sharedpref" /><exclude domain="external" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" /><include domain="database" />
+    </device-transfer>
+</data-extraction-rules>
