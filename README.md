@@ -27,7 +27,7 @@ The screenshots show sample data.
 
 Needs Android 13 or newer on a 64-bit ARM phone.
 
-1. Download [RideEarn.apk](RideEarn.apk) to the phone and open it. Allow installing from that source if asked.
+1. Download `RideEarn.apk` from [Releases](../../releases/latest) to the phone and open it. Allow installing from that source if asked.
 2. Allow notifications so reminders can show.
 3. On Samsung phones, tap **Fix now** in Settings so reminders aren't delayed.
 
@@ -70,6 +70,15 @@ Run these from the `android` folder in PowerShell:
 ```
 
 Before each release, raise `versionCode` and `versionName` in `android/app/build.gradle.kts`.
+
+### Publish
+
+Commit the new `RideEarn.apk`, then push a tag that matches the version. GitHub publishes the APK to Releases on its own.
+
+```powershell
+git tag v1.7
+git push origin main v1.7
+```
 
 ### Signing
 

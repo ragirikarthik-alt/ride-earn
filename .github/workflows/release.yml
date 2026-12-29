@@ -1,0 +1,23 @@
+# Pushing a version tag (v1.6, v1.7, ...) publishes RideEarn.apk from that commit to Releases.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then echo "Already released"; exit 0; fi
+          {
+            echo "Download **RideEarn.apk** below and open it on your phone. Needs Android 13 or newer (64-bit ARM)."
+            echo
+            echo "SHA-256: \`$(sha256sum RideEarn.apk | cut -d' ' -f1)\`"
+          } > notes.md
+          gh release create "$GITHUB_REF_NAME" RideEarn.apk --verify-tag --title "RE Ride & Earn $GITHUB_REF_NAME" --notes-file notes.md
