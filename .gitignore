@@ -6,6 +6,8 @@ keystore.properties
 
 # Build output
 *.apk
+# The finished app is kept in the repo
+!/RideEarn.apk
 *.aab
 *.idsig
 build/

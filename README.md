@@ -27,7 +27,7 @@ The screenshots show sample data.
 
 Needs Android 13 or newer on a 64-bit ARM phone.
 
-1. Copy `RideEarn.apk` to the phone and open it. Allow installing from that source if asked.
+1. Download [RideEarn.apk](RideEarn.apk) to the phone and open it. Allow installing from that source if asked.
 2. Allow notifications so reminders can show.
 3. On Samsung phones, tap **Fix now** in Settings so reminders aren't delayed.
 
